@@ -6,7 +6,7 @@ plugins {
 
 group = 'cuong.com'
 version = '0.0.1-SNAPSHOT'
-description = 'cart-service'
+description = 'dev71'
 
 java {
     toolchain {
